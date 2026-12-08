@@ -1,0 +1,255 @@
+{
+  "n_samples": 307511,
+  "n_splits": 5,
+  "random_state": 42,
+  "splitter": "StratifiedKFold",
+  "target_order_matches_npz": true,
+  "model_count": 49,
+  "models": [
+    {
+      "model": "logistic_regression",
+      "rows": 307511,
+      "output_file": "oof_logistic_regression.csv"
+    },
+    {
+      "model": "decision_tree",
+      "rows": 307511,
+      "output_file": "oof_decision_tree.csv"
+    },
+    {
+      "model": "random_forest",
+      "rows": 307511,
+      "output_file": "oof_random_forest.csv"
+    },
+    {
+      "model": "baseline_lightgbm",
+      "rows": 307511,
+      "output_file": "oof_baseline_lightgbm.csv"
+    },
+    {
+      "model": "baseline_xgboost",
+      "rows": 307511,
+      "output_file": "oof_baseline_xgboost.csv"
+    },
+    {
+      "model": "application_only_lightgbm",
+      "rows": 307511,
+      "output_file": "oof_application_only_lightgbm.csv"
+    },
+    {
+      "model": "application_only_xgboost",
+      "rows": 307511,
+      "output_file": "oof_application_only_xgboost.csv"
+    },
+    {
+      "model": "lightgbm_class_weight",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_class_weight.csv"
+    },
+    {
+      "model": "lightgbm_rus_1.0",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_rus_1.0.csv"
+    },
+    {
+      "model": "lightgbm_ros_1.0",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_ros_1.0.csv"
+    },
+    {
+      "model": "lightgbm_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_multi_rus.csv"
+    },
+    {
+      "model": "lightgbm_smotenc",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_smotenc.csv"
+    },
+    {
+      "model": "lightgbm_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_bma_rus.csv"
+    },
+    {
+      "model": "xgboost_class_weight",
+      "rows": 307511,
+      "output_file": "oof_xgboost_class_weight.csv"
+    },
+    {
+      "model": "xgboost_rus_1.0",
+      "rows": 307511,
+      "output_file": "oof_xgboost_rus_1.0.csv"
+    },
+    {
+      "model": "xgboost_ros_1.0",
+      "rows": 307511,
+      "output_file": "oof_xgboost_ros_1.0.csv"
+    },
+    {
+      "model": "xgboost_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_xgboost_multi_rus.csv"
+    },
+    {
+      "model": "xgboost_smotenc",
+      "rows": 307511,
+      "output_file": "oof_xgboost_smotenc.csv"
+    },
+    {
+      "model": "xgboost_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_xgboost_bma_rus.csv"
+    },
+    {
+      "model": "lightgbm_gain0",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_gain0.csv"
+    },
+    {
+      "model": "lightgbm_corr098",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_corr098.csv"
+    },
+    {
+      "model": "xgboost_gain0",
+      "rows": 307511,
+      "output_file": "oof_xgboost_gain0.csv"
+    },
+    {
+      "model": "xgboost_corr098",
+      "rows": 307511,
+      "output_file": "oof_xgboost_corr098.csv"
+    },
+    {
+      "model": "lightgbm_rus_ratio_1.00",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_rus_ratio_1.00.csv"
+    },
+    {
+      "model": "lightgbm_rus_ratio_0.25",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_rus_ratio_0.25.csv"
+    },
+    {
+      "model": "lightgbm_rus_ratio_0.50",
+      "rows": 307511,
+      "output_file": "oof_lightgbm_rus_ratio_0.50.csv"
+    },
+    {
+      "model": "xgboost_rus_ratio_1.00",
+      "rows": 307511,
+      "output_file": "oof_xgboost_rus_ratio_1.00.csv"
+    },
+    {
+      "model": "xgboost_rus_ratio_0.25",
+      "rows": 307511,
+      "output_file": "oof_xgboost_rus_ratio_0.25.csv"
+    },
+    {
+      "model": "xgboost_rus_ratio_0.50",
+      "rows": 307511,
+      "output_file": "oof_xgboost_rus_ratio_0.50.csv"
+    },
+    {
+      "model": "ensemble_baseline",
+      "rows": 307511,
+      "output_file": "oof_ensemble_baseline.csv"
+    },
+    {
+      "model": "ensemble_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_ensemble_multi_rus.csv"
+    },
+    {
+      "model": "ensemble_class_weight",
+      "rows": 307511,
+      "output_file": "oof_ensemble_class_weight.csv"
+    },
+    {
+      "model": "ensemble_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_ensemble_bma_rus.csv"
+    },
+    {
+      "model": "ensemble_gain0",
+      "rows": 307511,
+      "output_file": "oof_ensemble_gain0.csv"
+    },
+    {
+      "model": "combo_lightgbm_class_weight",
+      "rows": 307511,
+      "output_file": "oof_combo_lightgbm_class_weight.csv"
+    },
+    {
+      "model": "combo_lightgbm_rus_0.25",
+      "rows": 307511,
+      "output_file": "oof_combo_lightgbm_rus_0.25.csv"
+    },
+    {
+      "model": "combo_lightgbm_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_combo_lightgbm_multi_rus.csv"
+    },
+    {
+      "model": "combo_lightgbm_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_combo_lightgbm_bma_rus.csv"
+    },
+    {
+      "model": "combo_xgboost_class_weight",
+      "rows": 307511,
+      "output_file": "oof_combo_xgboost_class_weight.csv"
+    },
+    {
+      "model": "combo_xgboost_rus_0.25",
+      "rows": 307511,
+      "output_file": "oof_combo_xgboost_rus_0.25.csv"
+    },
+    {
+      "model": "combo_xgboost_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_combo_xgboost_multi_rus.csv"
+    },
+    {
+      "model": "combo_xgboost_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_combo_xgboost_bma_rus.csv"
+    },
+    {
+      "model": "ensemble_gain0_rus_0.25",
+      "rows": 307511,
+      "output_file": "oof_ensemble_gain0_rus_0.25.csv"
+    },
+    {
+      "model": "ensemble_gain0_multi_rus",
+      "rows": 307511,
+      "output_file": "oof_ensemble_gain0_multi_rus.csv"
+    },
+    {
+      "model": "ensemble_gain0_class_weight",
+      "rows": 307511,
+      "output_file": "oof_ensemble_gain0_class_weight.csv"
+    },
+    {
+      "model": "ensemble_gain0_bma_rus",
+      "rows": 307511,
+      "output_file": "oof_ensemble_gain0_bma_rus.csv"
+    },
+    {
+      "model": "ensemble_baseline_lgbm_weight_0.25",
+      "rows": 307511,
+      "output_file": "oof_ensemble_baseline_lgbm_weight_0.25.csv"
+    },
+    {
+      "model": "ensemble_baseline_lgbm_weight_0.50",
+      "rows": 307511,
+      "output_file": "oof_ensemble_baseline_lgbm_weight_0.50.csv"
+    },
+    {
+      "model": "ensemble_baseline_lgbm_weight_0.75",
+      "rows": 307511,
+      "output_file": "oof_ensemble_baseline_lgbm_weight_0.75.csv"
+    }
+  ]
+}
